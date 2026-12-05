@@ -14,9 +14,11 @@
     "vite": "^8.4.0"
   },
   "dependencies": {
-    "bootstrap": "^5.3.9"
+    "bootstrap": "^5.3.9",
+    "bootstrap-icons": "^1.13.2"
   },
   "allowScripts": {
-    "sass@1.108.2": true
+    "sass@1.108.2": true,
+    "bootstrap-icons@1.13.2": true
   }
 }
