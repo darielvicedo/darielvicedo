@@ -1,7 +1,3 @@
-import "./scss/styles.scss";
-import "bootstrap-icons/font/bootstrap-icons.css";
-import "bootstrap";
-
 document.querySelector<HTMLDivElement>("#home")!.innerHTML = /*html*/ `
 <div class="row">
     <div class="d-none d-md-block col-md-3"></div>
@@ -49,7 +45,7 @@ document.querySelector<HTMLDivElement>("#home")!.innerHTML = /*html*/ `
                             >
                         </p>
 
-                        <a href="#" class="btn btn-secondary">¡Quiero ir!</a>
+                        <a href="/senderos/corazon-del-valle.html" class="btn btn-secondary">Detalles</a>
                     </div>
                 </div>
             </div>
