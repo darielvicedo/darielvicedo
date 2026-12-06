@@ -7,7 +7,7 @@ document.querySelector<HTMLDivElement>("#home")!.innerHTML = /*html*/ `
             <div class="col">
                 <div class="card border-0 h-100 shadow-sm">
                     <img
-                        src="https://1drv.ms/i/c/723dca80298e4061/IQQdDKAWUlC3SZymbnyIoo88Ac86FqNvxRDLE4NdL7ilzN4"
+                        src="https://1drv.ms/i/c/723dca80298e4061/IQSX2-CgAzdTRqITPe5EBnoFAX6mHMCCOmCjAV8P-59Ea6w"
                         class="card-img-top"
                         alt="Sendero: Corazon del Valle"
                     />
