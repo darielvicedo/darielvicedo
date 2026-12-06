@@ -20,7 +20,7 @@ document.querySelector<HTMLDivElement>("#home")!.innerHTML = /*html*/ `
                         <h6 class="card-subtitle mb-2 text-secondary">Sendero</h6>
                         <p class="card-text">
                             Un hermoso y tranquilo paseo por el
-                            mismo coraz&oacute;n del valle, ideal
+                            coraz&oacute;n del Valle del Yumur&iacute;, ideal
                             para hacer fotograf&iacute;as al
                             amanecer y comenzar el d&iacute;a
                             cargados de energ&iacute;a.

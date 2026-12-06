@@ -7,11 +7,11 @@ document.querySelector<HTMLDivElement>("#navbar")!.innerHTML = /*html*/ `
     <div class="container-fluid">
         <a class="navbar-brand text-dark" href="#">
             <img
-                src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo.svg"
+                src="/favicon-32x32.png"
                 alt="Logo"
-                width="30"
-                height="24"
-                class="d-inline-block align-text-middle"
+                width="32"
+                height="32"
+                class="d-inline-block align-text-middle rounded"
             />
             El matancero errante
         </a>
