@@ -4,13 +4,13 @@ import fs from "node:fs";
 
 function getHtmlEntries(): Record<string, string> {
 	const entries: Record<string, string> = {
-		main: resolve(__dirname, "index.html"),
+		main: resolve(import.meta.dirname, "index.html"),
 	};
 
 	const folders = ["senderos", "blog"];
 
 	for (const folder of folders) {
-		const dirPath = resolve(__dirname, folder);
+		const dirPath = resolve(import.meta.dirname, folder);
 		if (!fs.existsSync(dirPath)) continue;
 
 		for (const file of fs.readdirSync(dirPath)) {
