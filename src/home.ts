@@ -17,7 +17,7 @@ document.querySelector<HTMLDivElement>("#home")!.innerHTML = /*html*/ `
                     />
                     <div class="card-body bg-light">
                         <h5 class="card-title text-primary">Coraz&oacute;n del Valle</h5>
-                        <h6 class="card-subtitle mb-2 text-info">Sendero</h6>
+                        <h6 class="card-subtitle mb-2 text-secondary">Sendero</h6>
                         <p class="card-text">
                             Un hermoso y tranquilo paseo por el
                             mismo coraz&oacute;n del valle, ideal
