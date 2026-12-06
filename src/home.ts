@@ -9,7 +9,7 @@ document.querySelector<HTMLDivElement>("#home")!.innerHTML = /*html*/ `
     <div class="col-md-9">
         <div class="row row-cols-1 row-cols-md-3 g-3">
             <div class="col">
-                <div class="card border-0 h-100 shadow">
+                <div class="card border-0 h-100 shadow-sm">
                     <img
                         src="https://1drv.ms/i/c/723dca80298e4061/IQQdDKAWUlC3SZymbnyIoo88Ac86FqNvxRDLE4NdL7ilzN4"
                         class="card-img-top"
