@@ -4,6 +4,7 @@ import "bootstrap";
 
 import { initGtm } from "./gtag";
 import { initNavbarFromDataset } from "./navbar";
+import { initRoutesFromDataset } from "./routes";
 
 const gtmId = import.meta.env.VITE_GTM_ID as string | undefined;
 if (gtmId) {
@@ -11,3 +12,4 @@ if (gtmId) {
 }
 
 initNavbarFromDataset();
+initRoutesFromDataset();
