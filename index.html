@@ -32,12 +32,27 @@
 			<div id="app-navbar" data-active="home"></div>
 		</header>
 
-		<main id="home" class="container-fluid flex-grow-1 mb-5"></main>
+		<main class="container flex-grow-1 mb-5">
+			<div class="row">
+				<div class="d-none d-md-block col-md-3">
+					<div id="fb-widget"></div>
+				</div>
+
+				<div id="app-home" class="col-md-9"></div>
+			</div>
+		</main>
 
 		<footer></footer>
 
 		<script type="module" src="/src/main.ts"></script>
 		<script type="module" src="/src/gtag.ts"></script>
 		<script type="module" src="/src/home.ts"></script>
+		<script type="module" src="/src/fbwidget.ts"></script>
+		<script
+			async
+			defer
+			crossorigin="anonymous"
+			src="https://connect.facebook.net/es_ES/sdk.js#xfbml=1&version=v18.0"
+		></script>
 	</body>
 </html>

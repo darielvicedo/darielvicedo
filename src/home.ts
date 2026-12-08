@@ -1,8 +1,4 @@
-document.querySelector<HTMLDivElement>("#home")!.innerHTML = /*html*/ `
-<div class="row">
-    <div class="d-none d-md-block col-md-3"></div>
-
-    <div class="col-md-9">
+document.querySelector<HTMLDivElement>("#app-home")!.innerHTML = /*html*/ `
         <div class="row row-cols-1 row-cols-md-3 g-3">
             <div class="col">
                 <div class="card border-3 border-info h-100 shadow-sm">
@@ -57,6 +53,4 @@ document.querySelector<HTMLDivElement>("#home")!.innerHTML = /*html*/ `
                 </div>
             </div>
         </div>
-    </div>
-</div>
 `;
