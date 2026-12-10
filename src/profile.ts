@@ -27,7 +27,7 @@ document.querySelector<HTMLDivElement>("#app-profile")!.innerHTML = /*html*/ `
             </p>
             <hr class="border-light" />
             <div class="d-flex justify-content-center align-items-center flex-wrap mb-2">
-                <strong class="text-bg-primary p-1">servicios</strong>
+                <strong class="text-bg-primary p-1 m-1">servicios</strong>
                 <span class="text-bg-secondary p-1 m-1">excursiones</span>
                 <span class="text-bg-secondary p-1 m-1">senderos</span>
                 <span class="text-bg-secondary p-1 m-1">acampadas</span>
