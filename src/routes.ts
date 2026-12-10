@@ -75,7 +75,7 @@ export function renderRoutes(options: RouteOptions = {}): void {
 						<span class="font-monospace text-dark">${item.time}</span>
 					</p>
 
-					<a href="${item.href}" class="btn btn-secondary">Detalles</a>
+					<a href="${item.href}" class="btn btn-secondary float-end">Detalles</a>
 				</div>
 			</div>
 		</div>
