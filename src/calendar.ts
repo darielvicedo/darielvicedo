@@ -128,8 +128,11 @@ export function renderCalendar(
 
 	const theadHtml = `
     <thead>
+	  <tr>
+	    <th colspan="7" class="text-center p-0"><small>Enero/2027</small></th>
+	  </tr>
       <tr>
-        ${WEEKDAYS_MON_FIRST.map((dayName) => `<th scope="col" class="text-end">${dayName}</th>`).join("")}
+        ${WEEKDAYS_MON_FIRST.map((dayName) => `<th scope="col" class="text-end py-0">${dayName}</th>`).join("")}
       </tr>
     </thead>
   `;
@@ -172,7 +175,14 @@ export function renderCalendar(
   `;
 
 	container.innerHTML = /*html*/ `
-    <table class="${tableClassName}">${theadHtml}${tbodyHtml}</table>
+	<div class="card bg-dark">
+		<div class="card-body p-1">
+			<table class="${tableClassName} mb-0">
+				${theadHtml}
+				${tbodyHtml}
+			</table>
+		</div>
+	<div>
     `;
 	return container.querySelector<HTMLTableElement>("table");
 }
