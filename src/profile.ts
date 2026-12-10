@@ -10,9 +10,14 @@ document.querySelector<HTMLDivElement>("#app-profile")!.innerHTML = /*html*/ `
                     class="rounded-circle"
                 />
             </div>
-            <h3 class="text-center text-light">
+            <h3 class="text-center text-light mb-0">
                 Dariel Vicedo
             </h3>
+            <p class="text-center">
+                <a href="mailto:daarielvicedo@gmail.com" class="link-primary link-underline link-underline-opacity-0">
+                    darielvicedo@gmail.com
+                </a>
+            </p>
             <p
                 class="card-text text-center text-light p-1 mb-0"
             >
@@ -21,26 +26,14 @@ document.querySelector<HTMLDivElement>("#app-profile")!.innerHTML = /*html*/ `
                 Cubano.
             </p>
             <hr class="border-light" />
-            <p class="card-text text-center">
-                <strong class="text-bg-primary py-0 px-2"
-                    >servicios</strong
-                >
-                <span class="text-bg-secondary py-0 px-1"
-                    >excursiones</span
-                >
-                <span class="text-bg-secondary py-0 px-1"
-                    >senderos</span
-                >
-                <span class="text-bg-secondary py-0 px-1"
-                    >acampadas</span
-                >
-                <span class="text-bg-secondary py-0 px-1"
-                    >desarrollo web</span
-                >
-                <span class="text-bg-secondary py-0 px-1"
-                    >marketing</span
-                >
-            </p>
+            <div class="d-flex justify-content-center align-items-center flex-wrap mb-2">
+                <strong class="text-bg-primary p-1">servicios</strong>
+                <span class="text-bg-secondary p-1 m-1">excursiones</span>
+                <span class="text-bg-secondary p-1 m-1">senderos</span>
+                <span class="text-bg-secondary p-1 m-1">acampadas</span>
+                <span class="text-bg-secondary p-1 m-1">desarrollo web</span>
+                <span class="text-bg-secondary p-1 m-1">marketing</span>
+            </div>
             <p class="card-text text-center">
                 <a
                     href="https://t.me/darielvicedo"
