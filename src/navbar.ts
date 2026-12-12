@@ -1,4 +1,4 @@
-export type NavSection = "home" | "senderos" | "blog" | "acerca";
+export type NavSection = "home" | "senderos" | "eventos" | "blog" | "acerca";
 
 export interface NavbarOptions {
 	/** Selector CSS del contenedor donde se renderizará el navbar (por defecto "#app-navbar") */
@@ -33,6 +33,12 @@ const NAV_ITEMS: NavItem[] = [
 		label: "Senderos",
 		href: "/senderos/",
 		icon: "bi-compass-fill",
+	},
+	{
+		id: "eventos",
+		label: "Eventos",
+		href: "/eventos/",
+		icon: "bi-calendar-fill",
 	},
 	{
 		id: "blog",
