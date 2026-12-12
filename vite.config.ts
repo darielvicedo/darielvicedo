@@ -7,7 +7,7 @@ function getHtmlEntries(): Record<string, string> {
 		main: resolve(import.meta.dirname, "index.html"),
 	};
 
-	const folders = ["senderos", "blog"];
+	const folders = ["senderos", "eventos", "blog"];
 
 	for (const folder of folders) {
 		const dirPath = resolve(import.meta.dirname, folder);
